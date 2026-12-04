@@ -38,7 +38,8 @@
       },
       "config": {
         "hideBorder": false,
-        "hideDecorations": false
+        "hideDecorations": false,
+        "backgroundColor": "transparent"
       },
       "locked": false,
       "visible": true,
@@ -361,7 +362,7 @@
   "templateId": "cyberpunk",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796393742959_sjwwv",
-    "updatedAt": "2026-12-04T14:15:46.917Z"
+    "revision": "rev_1796393776363_f46k3",
+    "updatedAt": "2026-12-04T14:16:19.121Z"
   }
 }
