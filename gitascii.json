@@ -10,7 +10,7 @@
         "y": 98
       },
       "size": {
-        "width": 792,
+        "width": 800,
         "height": 280
       },
       "config": {
@@ -359,7 +359,7 @@
   "templateId": "cyberpunk",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796392947640_dbuhp",
-    "updatedAt": "2026-12-04T14:02:31.753Z"
+    "revision": "rev_1796393248384_jcrnn",
+    "updatedAt": "2026-12-04T14:07:31.805Z"
   }
 }
