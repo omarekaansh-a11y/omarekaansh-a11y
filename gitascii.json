@@ -45,6 +45,29 @@
       "zIndex": 2
     },
     {
+      "instanceId": "widget_d31a1ca6-aa13-4c94-94ca-163e0b1f47a7",
+      "widgetId": "custom-image",
+      "name": "Custom-image Widget",
+      "position": {
+        "x": 0,
+        "y": 832
+      },
+      "size": {
+        "width": 800,
+        "height": 472
+      },
+      "config": {
+        "imageUrl": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Mario_Gameplay.gif",
+        "src": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Mario_Gameplay.gif",
+        "url": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Mario_Gameplay.gif",
+        "hideBorder": true,
+        "hideDecorations": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3
+    },
+    {
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
@@ -64,7 +87,7 @@
       },
       "locked": false,
       "visible": true,
-      "zIndex": 3,
+      "zIndex": 4,
       "instanceId": "widget_1796388809126_3"
     },
     {
@@ -87,7 +110,7 @@
       },
       "locked": false,
       "visible": true,
-      "zIndex": 4
+      "zIndex": 5
     },
     {
       "instanceId": "widget_d93643bf-8079-4791-bb2d-7aeb8f0c3990",
@@ -112,7 +135,7 @@
       },
       "locked": false,
       "visible": true,
-      "zIndex": 5
+      "zIndex": 6
     },
     {
       "instanceId": "widget_a82c1a8b-ac10-4454-b424-064a84a9a94d",
@@ -139,7 +162,7 @@
       },
       "locked": false,
       "visible": true,
-      "zIndex": 6
+      "zIndex": 7
     },
     {
       "instanceId": "widget_a24052ec-0b70-4722-b03d-687b1efdbfae",
@@ -164,7 +187,7 @@
       },
       "locked": false,
       "visible": true,
-      "zIndex": 7
+      "zIndex": 8
     },
     {
       "instanceId": "widget_68da27bb-3b03-48f7-a4e4-9fe9659f4850",
@@ -296,7 +319,7 @@
       },
       "locked": false,
       "visible": true,
-      "zIndex": 8
+      "zIndex": 9
     },
     {
       "instanceId": "widget_8cf4ec07-ec91-4fb4-afe6-785a8cc699f0",
@@ -320,27 +343,6 @@
       },
       "locked": false,
       "visible": true,
-      "zIndex": 9
-    },
-    {
-      "instanceId": "widget_d31a1ca6-aa13-4c94-94ca-163e0b1f47a7",
-      "widgetId": "custom-image",
-      "name": "Custom-image Widget",
-      "position": {
-        "x": 0,
-        "y": 920
-      },
-      "size": {
-        "width": 800,
-        "height": 240
-      },
-      "config": {
-        "imageUrl": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Mario_Gameplay.gif",
-        "src": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Mario_Gameplay.gif",
-        "url": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Mario_Gameplay.gif"
-      },
-      "locked": false,
-      "visible": true,
       "zIndex": 10
     }
   ],
@@ -359,7 +361,7 @@
   "templateId": "cyberpunk",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796393248384_jcrnn",
-    "updatedAt": "2026-12-04T14:07:31.805Z"
+    "revision": "rev_1796393742959_sjwwv",
+    "updatedAt": "2026-12-04T14:15:46.917Z"
   }
 }
